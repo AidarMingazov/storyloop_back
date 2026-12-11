@@ -226,11 +226,11 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    pg (1.7.0)
-    pg (1.7.0-aarch64-linux)
-    pg (1.7.0-aarch64-linux-musl)
-    pg (1.7.0-x86_64-linux)
-    pg (1.7.0-x86_64-linux-musl)
+    pg (1.7.1)
+    pg (1.7.1-aarch64-linux)
+    pg (1.7.1-aarch64-linux-musl)
+    pg (1.7.1-x86_64-linux)
+    pg (1.7.1-x86_64-linux-musl)
     posthog-ruby (3.34.3)
       concurrent-ruby (~> 1)
     pp (0.6.4)
@@ -430,7 +430,7 @@ DEPENDENCIES
   json_schemer (~> 2.5)
   kamal
   letter_opener_web (~> 3.0)
-  pg (~> 1.1)
+  pg (~> 1.7)
   posthog-ruby (~> 3.34)
   propshaft
   puma (>= 5.0)
